@@ -1,100 +1,40 @@
 # PyTorch Foundation Logos
 
-This repository contains official artwork in standard formats for the **PyTorch Foundation**, its foundation-hosted projects, ecosystem projects, and working groups. Artwork is provided in commonly used formats such as **SVG** and **PNG**, and in multiple variants (for example: color, black, and white) where applicable.
+[![Artwork Library](https://img.shields.io/badge/Artwork-Library-EE4C2C)](https://pytorch-fdn.github.io/artwork/)
+[![Brand Book](https://img.shields.io/badge/Brand-Book-EE4C2C)](https://github.com/pytorch-fdn/artwork/blob/main/pytorch_brand__book_web.pdf)
+[![Trademark Guidelines](https://img.shields.io/badge/Trademark-Guidelines-555555)](LICENSE.md)
 
-With most modern browsers, you can right-click and copy the logo of your choice directly from the site. While PNG is widely used, **SVG files are recommended** whenever possible, as they are smaller in size, scale cleanly at any resolution, and are suitable for both print and high-resolution displays.
+This repository contains official artwork for the **PyTorch Foundation**, its foundation-hosted projects, ecosystem projects, and working groups. Logos are available in **SVG** and **PNG**, with color, black, and white variants where available.
 
-Use of the PyTorch Foundation name, logos, and related marks is subject to the trademark terms and usage guidelines described in [LICENSE.md](LICENSE.md). Unauthorized or improper use of these marks is prohibited.
+## Find and Use Artwork
 
-For visual identity guidance, refer to the [PyTorch Brand Book (PDF)](https://github.com/pytorch-fdn/artwork/blob/main/pytorch_brand__book_web.pdf).
+Visit the [artwork library](https://pytorch-fdn.github.io/artwork/) to browse available logos. Right-click a logo to copy or save it in most browsers.
 
-Visit the GitHub Pages artwork site:
+- **SVG** scales cleanly at any size and is recommended for print and high-resolution displays.
+- **PNG** is a good choice for tools that require a raster image.
 
-https://pytorch-fdn.github.io/artwork/
+Use of the PyTorch Foundation name, logos, and related marks is subject to the trademark terms and usage guidelines in [LICENSE.md](LICENSE.md). For visual identity guidance, see the [PyTorch Brand Book (PDF)](https://github.com/pytorch-fdn/artwork/blob/main/pytorch_brand__book_web.pdf).
 
----
+## Contribute Artwork
 
-## Updating Artwork & Submitting Pull Requests
+Submit artwork additions and updates through a pull request. Use approved artwork and place it in the appropriate directory.
 
-Artwork updates and additions are managed through pull requests to this repository.
+| Artwork | Directory | What to include |
+| --- | --- | --- |
+| PyTorch Foundation logos | `assets/img/pytorch_foundation_logo/` | Approved stacked and horizontal logos, available in SVG and PNG |
+| Foundation-hosted project logos | `projects/<ProjectName>/` | Official project logos and approved variants in SVG and/or PNG |
 
-### PyTorch Foundation Logo Assets
+Give each foundation-hosted project its own directory. Examples include `projects/PyTorch/`, `projects/vLLM/`, and `projects/DeepSpeed/`.
 
-PyTorch Foundation logo assets should be added under:
+### Add or Update a Project Card
 
-```txt
-/assets/img/pytorch_foundation_logo
-```
+1. Add the approved logo files to the project directory.
+2. Add or update the project card in the relevant section of [`index.html`](index.html).
+3. Set a preview image for the card. Use an SVG icon variant with a transparent background when available.
+4. Preview the page and verify that the card displays correctly and that its links open the intended artwork.
+5. Open a pull request for review. Include the project name and a brief summary of the changes.
 
-This includes:
-- stacked logos
-- horizontal logos
-- SVG and PNG variants
-- approved branding assets and variations
+## Questions
 
-### Foundation-Hosted Projects
-
-Foundation-hosted project artwork should be added under:
-
-```txt
-/projects/<ProjectName>
-```
-
-Example:
-
-```txt
-/projects/PyTorch
-/projects/vLLM
-/projects/DeepSpeed
-```
-
-Each foundation-hosted project should have its own dedicated directory containing:
-- official logo assets
-- SVG and/or PNG variants
-- approved branding variations
-
----
-
-## Pull Request Workflow
-
-```txt
-Add logo assets
-        ↓
-Update index.html project card
-        ↓
-Verify preview logo and links
-        ↓
-Submit pull request
-        ↓
-Review and approval
-```
-
-### Website Directory Updates
-
-The GitHub Pages website directory is managed through:
-
-```txt
-/index.html
-```
-
-When adding a new foundation-hosted project:
-
-- create the project directory under `/projects`
-- add the approved logo assets
-- add a new project card entry to `index.html`
-- include a preview logo/icon for the website card display
-- verify that all links and preview assets render correctly
-
-Project cards should only be added or updated within the relevant section of `index.html`.
-
-### Preview Logo Recommendations
-
-Preview logos used for website cards should:
-- preferably use SVG format
-- use icon variants when available
-- maintain transparent backgrounds where possible
-
-For questions regarding artwork updates or branding usage, contact:
-
-**[ops@pytorch.org](mailto:ops@pytorch.org)**
+For help with artwork updates or branding usage, contact [ops@pytorch.org](mailto:ops@pytorch.org).
 
