@@ -36,5 +36,5 @@ Give each foundation-hosted project its own directory. Examples include `project
 
 ## Questions
 
-For help with artwork updates or branding usage, contact [ops@pytorch.org](mailto:ops@pytorch.org).
+For help with artwork updates or branding usage, contact [ops@pytorch.org](mailto:ops@pytorch.org)
 
