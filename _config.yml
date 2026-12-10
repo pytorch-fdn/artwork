@@ -1,30 +1,27 @@
-# Settings
-project_name: PyTorch Foundation
-primary_logo: other/pytorch_foundation/horizontal/color/pytorch_foundation-horizontal-color.svg
-header_logo: other/pytorch_foundation/horizontal/white/pytorch_foundation-horizontal-white.svg
+title: PyTorch Foundation Artwork
+description: >-
+  Logos and branding assets for the PyTorch Foundation, its foundation-hosted projects,
+  ecosystem projects, and working groups.
+
+favicon: assets/img/favicon.png
+primary_logo:
+header_logo: assets/img/pytorch_foundation_logo/horizontal/svg/PyTorchFLogo_Horiz_White.svg
 github_repo: https://github.com/pytorch-fdn/artwork
+section_image: assets/img/pytorch_bg.jpg
 theme_color_1: DE3412
 theme_color_2: F05F42
-contact_email: support@pytorch.org
-font_stylesheet: https://fonts.googleapis.com/css?family=Montserrat:700,400&display=swap&ver=7.1.5
-font_heading: 'Montserrat'
-font_body: Helvetica, sans-serif
-brand_book_url: pytorch_brand__book_web.pdf
 
-# categories of logos, for grouping on main logo page. Must match level: in front matter of each logoset README.md file
 logo_categories:
   - Foundation-hosted Projects
-  - Other Artwork
-  - Archived
+  - Other Logos
 
-# Maps each directory to a category and level by default so you don't need to specify this in each directory's README.md front matter; these values can be overridden there.
 defaults:
   - scope:
       path: "other"
       type: "pages"
     values:
       layout: "logos"
-      level: "Other Artwork"
+      level: "Other Logos"
   - scope:
       path: "projects"
       type: "pages"
@@ -36,13 +33,9 @@ defaults:
 readme_index:
   with_frontmatter: true
 theme: artwork-template
-sass:
-  style: compressed
 exclude:
+  - vendor
+  - node_modules
   - Gemfile
   - Gemfile.lock
-  - scripts/
-  - .githooks/
-  - .pre-commit-config.yaml
-  - .rubocop.yml
-  - vendor/
+  - lfess-artwork

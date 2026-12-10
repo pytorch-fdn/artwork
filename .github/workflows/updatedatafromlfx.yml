@@ -6,11 +6,13 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-      pull-requests: write
     steps:
-      - uses: jmertic/lfx-tac-actions@11a535b808401d051d7e2fba1448b044e1b1db56 # 20261210
+      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        id: app-token
+        with:
+          client-id: ${{ vars.APP_CLIENT_ID }}
+          private-key: ${{ secrets.APP_PRIVATE_KEY }}
+      - uses: jmertic/lfx-tac-actions@947e14aec393632860682fad1cb9684bbd21a97f # 20261202
         with:
           updateprojects: false
           updatetacmembers: false
@@ -21,4 +23,4 @@ jobs:
         env:
           repository: ${{ github.repository }}
           ref: ${{ github.ref }}
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ steps.app-token.outputs.token }}
