@@ -1,40 +1,28 @@
-# PyTorch Foundation Logos
+# Artwork
 
-[![Artwork Library](https://img.shields.io/badge/Artwork-Library-EE4C2C)](https://pytorch-fdn.github.io/artwork/)
-[![Brand Book](https://img.shields.io/badge/Brand-Book-EE4C2C)](https://github.com/pytorch-fdn/artwork/blob/main/pytorch_brand__book_web.pdf)
-[![Trademark Guidelines](https://img.shields.io/badge/Trademark-Guidelines-555555)](LICENSE.md)
+This repository contains artwork and other assets for Academy Software Foundation and it's projects and programs.
 
-This repository contains official artwork for the **PyTorch Foundation**, its foundation-hosted projects, ecosystem projects, and working groups. Logos are available in **SVG** and **PNG**, with color, black, and white variants where available.
+If you are a chairperson of a committee, ensure that the artwork in this repository relating to your work are up-to-date.
 
-## Find and Use Artwork
+Since this repo represents the "source of truth", some external dependencies may depend on the exact url of the assets in this repository, so beware of the potential consequences.
 
-Visit the [artwork library](https://pytorch-fdn.github.io/artwork/) to browse available logos. Right-click a logo to copy or save it in most browsers.
+Refer to the [PyTorch Brand Book (PDF)](pytorch_brand__book_web.pdf) for guidelines on how to use the logos.
 
-- **SVG** scales cleanly at any size and is recommended for print and high-resolution displays.
-- **PNG** is a good choice for tools that require a raster image.
+## Instructions
 
-Use of the PyTorch Foundation name, logos, and related marks is subject to the trademark terms and usage guidelines in [LICENSE.md](LICENSE.md). For visual identity guidance, see the [PyTorch Brand Book (PDF)](https://github.com/pytorch-fdn/artwork/blob/main/pytorch_brand__book_web.pdf).
+Instructions for adding/updating artwork can be found [here](https://github.com/linuxfoundation/artwork-template/blob/main/INSTRUCTIONS.md).
 
-## Contribute Artwork
+> [!NOTE]
+> Please ensure that your artwork is appropriately cropped to reduce unnecessary whitespace.
 
-Submit artwork additions and updates through a pull request. Use approved artwork and place it in the appropriate directory.
+Specific artwork versions include:
 
-| Artwork | Directory | What to include |
-| --- | --- | --- |
-| PyTorch Foundation logos | `assets/img/pytorch_foundation_logo/` | Approved stacked and horizontal logos, available in SVG and PNG |
-| Foundation-hosted project logos | `projects/<ProjectName>/` | Official project logos and approved variants in SVG and/or PNG |
+- Horizontal - These are horizontal logos in a rectangular (but nonsquare) format. The vertical side length is smaller than the horizontal side length.
+- Stacked - These are stacked logos like roundels or others in or near a 1:1 format. They typically contain the project name at the bottom and the icon at the top.
+- Icon - These are icons for use in e.g. toolbars. Icons are often simplified versions of the stacked logos.
 
-Give each foundation-hosted project its own directory. Examples include `projects/PyTorch/`, `projects/vLLM/`, and `projects/DeepSpeed/`.
+# License
 
-### Add or Update a Project Card
+License details are available in the [LICENSE.md](LICENSE.md) file.
 
-1. Add the approved logo files to the project directory.
-2. Add or update the project card in the relevant section of [`index.html`](index.html).
-3. Set a preview image for the card. Use an SVG icon variant with a transparent background when available.
-4. Preview the page and verify that the card displays correctly and that its links open the intended artwork.
-5. Open a pull request for review. Include the project name and a brief summary of the changes.
-
-## Questions
-
-For help with artwork updates or branding usage, contact [ops@pytorch.org](mailto:ops@pytorch.org)
-
+Questions? Please email [support@pytorch.org](mailto:support@pytorch.org).
