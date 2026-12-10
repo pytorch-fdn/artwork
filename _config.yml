@@ -3,17 +3,20 @@ description: >-
   Logos and branding assets for the PyTorch Foundation, its foundation-hosted projects,
   ecosystem projects, and working groups.
 
+# Settings
 primary_logo: other/pytorch_foundation/horizontal/color/pytorch_foundation-horizontal-color.svg
 header_logo: other/pytorch_foundation/horizontal/white/pytorch_foundation-horizontal-white.svg
 github_repo: https://github.com/pytorch-fdn/artwork
 theme_color_1: DE3412
 theme_color_2: F05F42
 
+# categories of logos, for grouping on main logo page. Must match level: in front matter of each logoset README.md file
 logo_categories:
   - Foundation-hosted Projects
   - Other Artwork
   - Archived
 
+# maps each directory to a category and level by default so you don't need to specific this in each one; can be overriden however in each directory's README.md file frontmatter
 defaults:
   - scope:
       path: "other"
