@@ -1,6 +1,6 @@
 # Artwork
 
-This repository contains artwork and other assets for Academy Software Foundation and it's projects and programs.
+This repository contains artwork and other assets for PyTorch Foundation and it's projects and programs.
 
 If you are a chairperson of a committee, ensure that the artwork in this repository relating to your work are up-to-date.
 

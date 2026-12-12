@@ -1,14 +1,15 @@
-title: PyTorch Foundation Artwork
-description: >-
-  Logos and branding assets for the PyTorch Foundation, its foundation-hosted projects,
-  ecosystem projects, and working groups.
-
 # Settings
+project_name: PyTorch Foundation
 primary_logo: other/pytorch_foundation/horizontal/color/pytorch_foundation-horizontal-color.svg
 header_logo: other/pytorch_foundation/horizontal/white/pytorch_foundation-horizontal-white.svg
 github_repo: https://github.com/pytorch-fdn/artwork
 theme_color_1: DE3412
 theme_color_2: F05F42
+contact_email: support@pytorch.org
+font_stylesheet: https://fonts.googleapis.com/css?family=Montserrat:700,400&display=swap&ver=7.1.5
+font_heading: 'Montserrat'
+font_body: Helvetica, sans-serif
+brand_book_url: pytorch_brand__book_web.pdf
 
 # categories of logos, for grouping on main logo page. Must match level: in front matter of each logoset README.md file
 logo_categories:
@@ -35,10 +36,13 @@ defaults:
 readme_index:
   with_frontmatter: true
 theme: artwork-template
+sass:
+  style: compressed
 exclude:
-  - vendor
-  - node_modules
   - Gemfile
   - Gemfile.lock
-  - lfess-artwork
-  - scripts
+  - scripts/
+  - .githooks/
+  - .pre-commit-config.yaml
+  - .rubocop.yml
+  - vendor/
